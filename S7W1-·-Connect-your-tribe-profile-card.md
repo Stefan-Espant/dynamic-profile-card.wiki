@@ -8,3 +8,9 @@ Deze cyclus hoefde ik nog niets te ontwerpen. De enige opdracht in deze fase was
 Voor het bouwen moest ik toch deze code implementeren in het server-side project. Ik zette de bestaande bestanden in de nieuwe omgeving en in de code paste ik de links aan waar nodig was. Ook voegde ik de `head` in het juiste ejs bestand toe evenals de `footer`. Dit maakt de code een stuk efficiënter wanneer ik honderd webpagina's moet bouwen of aanpassen. Ik heb dit principe in het verleden ook met php gebruikt. Het voordeel nu is dat ik een template van javascript kan gebruiken en geen complexe nieuwe back-end taal hoef aan te leren.
 
 Deze stappen vond ik heel goed gaan. Ik ging vlot door deze stappen heen. 
+
+## Differentiatie
+> dinsdag 7 februari 2023
+
+## Talk REST API en JSON & Talk JS essentials 1
+> woensdag 8 februari 2023
